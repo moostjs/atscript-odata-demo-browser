@@ -9,15 +9,16 @@ import { useRoute, useRouter } from "vue-router";
 
 import ActionBar from "../components/ActionBar.vue";
 import RecordForm from "../components/RecordForm.vue";
-import { setUrl } from "../odata";
+import * as roastery from "../generated/roastery.as";
+import { urlOf } from "../odata";
 
 const props = defineProps<{ id: string }>();
 const route = useRoute();
 const router = useRouter();
-const orders = setUrl("Orders");
-const items = setUrl("OrderItems");
+const orders = urlOf(roastery.Order);
+const items = urlOf(roastery.OrderItem);
 const types = createDefaultCellTypes();
-const itemColumns = ref(["coffee_ID", "quantityKg", "unitPrice", "amount"]);
+const itemColumns = ref<string[]>(["coffee_ID", "quantityKg", "unitPrice", "amount"] satisfies (keyof roastery.OrderItem)[]);
 const details = ref<InstanceType<typeof RecordForm>>();
 const order = shallowRef<Record<string, unknown>>();
 const item = computed(() => route.query.item as string | undefined);
