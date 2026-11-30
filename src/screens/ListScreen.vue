@@ -13,13 +13,13 @@ import RoastCell from "../components/RoastCell.vue";
 import StatusCell from "../components/StatusCell.vue";
 import TableToolbar from "../components/TableToolbar.vue";
 import { actionToast } from "../lib/toasts";
-import { urlOf } from "../odata";
+import { odata } from "../odata";
 import type { ListConfig } from "../routes";
 
 const props = defineProps<{ screen: ListConfig }>();
 const route = useRoute();
 const router = useRouter();
-const url = urlOf(props.screen.type);
+const url = odata.urlOf(props.screen.type);
 const urlQuery = useTableUrlQuery(route, router); // filters, sorters and search live in the URL
 const columnNames = ref([...props.screen.columns]);
 const filterFields = ref([...props.screen.filters]);

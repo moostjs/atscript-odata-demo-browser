@@ -10,13 +10,13 @@ import { useRoute, useRouter } from "vue-router";
 import ActionBar from "../components/ActionBar.vue";
 import RecordForm from "../components/RecordForm.vue";
 import * as roastery from "../generated/roastery.as";
-import { urlOf } from "../odata";
+import { odata } from "../odata";
 
 const props = defineProps<{ id: string }>();
 const route = useRoute();
 const router = useRouter();
-const orders = urlOf(roastery.Order);
-const items = urlOf(roastery.OrderItem);
+const orders = odata.urlOf(roastery.Order);
+const items = odata.urlOf(roastery.OrderItem);
 const types = createDefaultCellTypes();
 const itemColumns = ref<(keyof roastery.OrderItem)[]>(["coffee_ID", "quantityKg", "unitPrice", "amount"]);
 const details = ref<InstanceType<typeof RecordForm>>();
