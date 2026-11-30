@@ -12,32 +12,32 @@ importers:
         specifier: 0.2.28
         version: 0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       '@atscript/db':
-        specifier: 0.1.203
-        version: 0.1.203(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
+        specifier: 0.1.204
+        version: 0.1.204(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
       '@atscript/db-client':
-        specifier: 0.1.203
-        version: 0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
+        specifier: 0.1.204
+        version: 0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
       '@atscript/odata':
         specifier: 0.0.3
-        version: 0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)
+        version: 0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)
       '@atscript/odata-client':
         specifier: 0.0.3
-        version: 0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)
+        version: 0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)
       '@atscript/typescript':
         specifier: 0.2.28
-        version: 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+        version: 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
       '@atscript/ui':
-        specifier: 0.1.201
-        version: 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
+        specifier: 0.1.202
+        version: 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
       '@atscript/ui-styles':
-        specifier: 0.1.201
-        version: 0.1.201(@unocss/preset-icons@66.13.0)(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vunor@0.5.0(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vue@3.5.46(typescript@5.9.3)))
+        specifier: 0.1.202
+        version: 0.1.202(@unocss/preset-icons@66.13.0)(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vunor@0.5.0(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vue@3.5.46(typescript@5.9.3)))
       '@atscript/vue-form':
-        specifier: 0.1.201
-        version: 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
+        specifier: 0.1.202
+        version: 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
       '@atscript/vue-table':
-        specifier: 0.1.201
-        version: 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(@atscript/vue-form@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(@tanstack/vue-virtual@3.13.57(vue@3.5.46(typescript@5.9.3)))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
+        specifier: 0.1.202
+        version: 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(@atscript/vue-form@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(@tanstack/vue-virtual@3.13.57(vue@3.5.46(typescript@5.9.3)))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
       '@fontsource-variable/inter':
         specifier: ^5.2.0
         version: 5.3.0
@@ -99,14 +99,14 @@ packages:
   '@atscript/core@0.2.28':
     resolution: {integrity: sha512-1FxgG83nL0i7Tz0y3j8WIHzrkjC7DJO1Cl7Y6E95IlDfiZOHBNbZkJkB+O+RjGSb+HyCyiTp24XIfLxcFbbLcQ==}
 
-  '@atscript/db-client@0.1.203':
-    resolution: {integrity: sha512-skefLSf0NtiYo2Hg9o3dlxZb2Fh110TnxNcyzD428cfszJcV5fJOVzzGHBLhJ3MGw7ZMRh7YecGmPGUGG1zkPw==}
+  '@atscript/db-client@0.1.204':
+    resolution: {integrity: sha512-adqbwdkwSMcYKTd/Sf/qspCQcsSgxHgfuDw+ajjAPJCGwUUn9Vhsfv4q143ZTHNLMydp9WCwKl5nuK3k3zJMcw==}
     peerDependencies:
-      '@atscript/db': ^0.1.203
+      '@atscript/db': ^0.1.204
       '@atscript/typescript': ^0.2.28
 
-  '@atscript/db@0.1.203':
-    resolution: {integrity: sha512-XRpPq9YQZnxYln6QjcacmaO4RxMv+b9UetXQohbMa7HvOJ6mF4n7QXUFVOQeTzSLxizs2bLjiL6PFvaQ/Gw/5g==}
+  '@atscript/db@0.1.204':
+    resolution: {integrity: sha512-nYIRRdbMMPC67TaBJJG6Pf+94NNTM4RbbeUTXwHQ6sWWskFzh2WwNsD4Ouby5VNnQfS1248C3Y+Vos1bnh3l2A==}
     peerDependencies:
       '@atscript/core': ^0.2.28
       '@atscript/typescript': ^0.2.28
@@ -147,14 +147,14 @@ packages:
       '@atscript/db':
         optional: true
 
-  '@atscript/ui-fns@0.1.201':
-    resolution: {integrity: sha512-d46W5Z48BcTGJA9BhjA0CPzV92LWLDU/ObZrjwoTjLDthj0S+hDaqG8BoxHSr3kTz5a4cw/M6wLEFvO73ePcLw==}
+  '@atscript/ui-fns@0.1.202':
+    resolution: {integrity: sha512-VwdSfkdJTtvOm/zHlDvwuGxhj054O7oTOwNlt/z3e1Uvm0895OawY5X/9stMLVqt7FlTx/BA9pCmCeJTbcfrnA==}
     peerDependencies:
       '@atscript/core': ^0.2.28
       '@atscript/typescript': ^0.2.28
 
-  '@atscript/ui-styles@0.1.201':
-    resolution: {integrity: sha512-4c/eBnHS73QU9w0a/o6+0fw77V2jPPgAbFVSpwKuNm4CjKLxuFd7Ih7PUFz9Hcvs7Kb63475NEh8f65RIcrfnQ==}
+  '@atscript/ui-styles@0.1.202':
+    resolution: {integrity: sha512-VEuMhFf/zb9IMguDLXx/AVQhJcdGlJI0YYLihC1vEBGoxDOOrLRrK8i/meIyUmVQ4xaMNUiTbfFkyW3NHmm42Q==}
     peerDependencies:
       '@unocss/preset-icons': ^66.7.0
       unocss: ^66.7.0
@@ -164,31 +164,31 @@ packages:
       unplugin-vue-components:
         optional: true
 
-  '@atscript/ui-table@0.1.201':
-    resolution: {integrity: sha512-LjCebyryH9yp2MsmgrOt6Q2ypaO/RuGNDl1uHC61pRd3G4e1DM99xb1VROM0Cfpv0ADshbaGFToAg9KC0aDMug==}
+  '@atscript/ui-table@0.1.202':
+    resolution: {integrity: sha512-l3l0NNDOOOLIfbzwQ4y78Xa8qVX3L8ACNIX68rHedTAkWH3Q/xe3Lo4AQ3uH5C9WfFc7A7OQwxX8DXq+yDbxGQ==}
     peerDependencies:
-      '@atscript/db-client': ^0.1.203
+      '@atscript/db-client': ^0.1.204
 
-  '@atscript/ui@0.1.201':
-    resolution: {integrity: sha512-lI5jplvqGQMOMQfSiJ5f0s6X8lUuuzk4mRI1bIwxPKCQdB+dC9b6ubXxJgI+wMyEopPTBpR+WGVTnF9oXwS09A==}
+  '@atscript/ui@0.1.202':
+    resolution: {integrity: sha512-9iUdhtn7KLQJ++Ds17a7wBeCKE9RURqL1KP3EX/2aysrYslB2We0Z1KrzKgKvqwTQ1eWPkq9SYclv3Fk1vqkGg==}
     peerDependencies:
       '@atscript/core': ^0.2.28
-      '@atscript/db': ^0.1.203
+      '@atscript/db': ^0.1.204
       '@atscript/typescript': ^0.2.28
 
-  '@atscript/vue-form@0.1.201':
-    resolution: {integrity: sha512-vTXKIpZXvj2AJN6kYP05h7LfJDivhdsbXFFgFsTw3mfL6mXJ0sYi1rlwiEvFVp+LI1bn5lYThchqVvXI+QzVwg==}
+  '@atscript/vue-form@0.1.202':
+    resolution: {integrity: sha512-4WsWDWucCI89uqPHY0HS8Sa5j6n01CT7sliovDNWKNaV0Gc5TV0cAX9+5JycjhKAE0GNog8PCJvA0GG7AirTNQ==}
     peerDependencies:
-      '@atscript/db-client': ^0.1.203
+      '@atscript/db-client': ^0.1.204
       '@atscript/typescript': ^0.2.28
       reka-ui: ^2.9.8
       vue: ^3
 
-  '@atscript/vue-table@0.1.201':
-    resolution: {integrity: sha512-sHTbI9Frr2kvVvwqNT7NlM9z3szuejnIncP74tCIMc3uxeYv/GIksHLPAohVHAKneZwno9jaXz+juPr1eDYQIA==}
+  '@atscript/vue-table@0.1.202':
+    resolution: {integrity: sha512-rmiDNCPa0QkuOSf7630lyHf30M/KO1ZO4dmEYYRtui3ZWsnUCfJI6MPMPHGlz1yak+wwHB3slwlw671OjuWzEA==}
     peerDependencies:
-      '@atscript/db-client': ^0.1.203
-      '@atscript/vue-form': ^0.1.201
+      '@atscript/db-client': ^0.1.204
+      '@atscript/vue-form': ^0.1.202
       '@tanstack/vue-virtual': ^3.13.26
       '@vueuse/core': ^14.3.0
       reka-ui: ^2.9.8
@@ -1362,73 +1362,73 @@ snapshots:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  '@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)':
+  '@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)':
     dependencies:
-      '@atscript/db': 0.1.203(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/db': 0.1.204(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
       '@uniqu/core': 0.2.2
       '@uniqu/url': 0.2.2
 
-  '@atscript/db@0.1.203(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)':
+  '@atscript/db@0.1.204(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)':
     dependencies:
       '@atscript/core': 0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
       '@uniqu/core': 0.2.2
 
-  '@atscript/odata-client@0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)':
+  '@atscript/odata-client@0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)':
     dependencies:
-      '@atscript/db': 0.1.203(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
-      '@atscript/db-client': 0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/odata': 0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/db': 0.1.204(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
+      '@atscript/db-client': 0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/odata': 0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
       '@uniqu/core': 0.2.2
     transitivePeerDependencies:
       - '@atscript/core'
       - '@atscript/ui'
 
-  '@atscript/odata@0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)':
+  '@atscript/odata@0.0.3(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(@atscript/ui@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@uniqu/core@0.2.2)':
     dependencies:
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
       '@uniqu/core': 0.2.2
       fast-xml-parser: 5.12.1
     optionalDependencies:
       '@atscript/core': 0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@atscript/db': 0.1.203(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
-      '@atscript/ui': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
+      '@atscript/db': 0.1.204(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
+      '@atscript/ui': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
 
-  '@atscript/typescript@0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)':
+  '@atscript/typescript@0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)':
     dependencies:
       '@atscript/core': 0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
       '@moostjs/event-cli': 0.7.13(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(moost@0.7.13)(wooks@0.8.8)
       moost: 0.7.13
     optionalDependencies:
-      '@atscript/db': 0.1.203(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
+      '@atscript/db': 0.1.204(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
     transitivePeerDependencies:
       - '@prostojs/logger'
       - '@prostojs/router'
       - '@wooksjs/event-core'
       - wooks
 
-  '@atscript/ui-fns@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)':
+  '@atscript/ui-fns@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)':
     dependencies:
       '@atscript/core': 0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
-      '@atscript/ui': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/ui': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
       '@prostojs/deserialize-fn': 0.0.6
     transitivePeerDependencies:
       - '@atscript/db'
 
-  '@atscript/ui-styles@0.1.201(@unocss/preset-icons@66.13.0)(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vunor@0.5.0(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vue@3.5.46(typescript@5.9.3)))':
+  '@atscript/ui-styles@0.1.202(@unocss/preset-icons@66.13.0)(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vunor@0.5.0(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vue@3.5.46(typescript@5.9.3)))':
     dependencies:
       '@iconify/utils': 3.1.7
       '@unocss/preset-icons': 66.13.0
       unocss: 66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))
       vunor: 0.5.0(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(unocss@66.13.0(@oxc-project/types@0.160.0)(cac@7.1.1)(rolldown@1.3.4)(srvx@1.0.8)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0)))(vue@3.5.46(typescript@5.9.3))
 
-  '@atscript/ui-table@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)':
+  '@atscript/ui-table@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)':
     dependencies:
-      '@atscript/db-client': 0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/ui': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
+      '@atscript/db-client': 0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/ui': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
       '@uniqu/core': 0.2.2
       '@uniqu/url': 0.2.2
     transitivePeerDependencies:
@@ -1436,31 +1436,31 @@ snapshots:
       - '@atscript/db'
       - '@atscript/typescript'
 
-  '@atscript/ui@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)':
+  '@atscript/ui@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)':
     dependencies:
       '@atscript/core': 0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@atscript/db': 0.1.203(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
-      '@atscript/db-client': 0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/db': 0.1.204(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28)(@uniqu/core@0.2.2)
+      '@atscript/db-client': 0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
 
-  '@atscript/vue-form@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))':
+  '@atscript/vue-form@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))':
     dependencies:
-      '@atscript/db-client': 0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
-      '@atscript/ui': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/ui-fns': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
+      '@atscript/db-client': 0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/ui': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/ui-fns': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
       reka-ui: 2.12.0(vue@3.5.46(typescript@5.9.3))
       vue: 3.5.46(typescript@5.9.3)
     transitivePeerDependencies:
       - '@atscript/core'
       - '@atscript/db'
 
-  '@atscript/vue-table@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(@atscript/vue-form@0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(@tanstack/vue-virtual@3.13.57(vue@3.5.46(typescript@5.9.3)))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))':
+  '@atscript/vue-table@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(@atscript/vue-form@0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3)))(@tanstack/vue-virtual@3.13.57(vue@3.5.46(typescript@5.9.3)))(@vueuse/core@14.4.0(vue@3.5.46(typescript@5.9.3)))(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))':
     dependencies:
-      '@atscript/db-client': 0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/ui': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/ui-table': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)
-      '@atscript/vue-form': 0.1.201(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.203(@atscript/db@0.1.203)(@atscript/typescript@0.2.28))(@atscript/db@0.1.203)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
+      '@atscript/db-client': 0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/ui': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/ui-table': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)
+      '@atscript/vue-form': 0.1.202(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db-client@0.1.204(@atscript/db@0.1.204)(@atscript/typescript@0.2.28))(@atscript/db@0.1.204)(@atscript/typescript@0.2.28)(reka-ui@2.12.0(vue@3.5.46(typescript@5.9.3)))(vue@3.5.46(typescript@5.9.3))
       '@tanstack/vue-virtual': 3.13.57(vue@3.5.46(typescript@5.9.3))
       '@uniqu/core': 0.2.2
       '@vueuse/core': 14.4.0(vue@3.5.46(typescript@5.9.3))
@@ -2475,7 +2475,7 @@ snapshots:
   unplugin-atscript@0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/typescript@0.2.28):
     dependencies:
       '@atscript/core': 0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)
-      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.203)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
+      '@atscript/typescript': 0.2.28(@atscript/core@0.2.28(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3))(@atscript/db@0.1.204)(@prostojs/logger@0.4.3)(@prostojs/router@0.3.7)(@wooksjs/event-core@0.8.8)(wooks@0.8.8)
       unplugin: 2.3.11
 
   unplugin-utils@0.3.2:
