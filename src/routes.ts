@@ -1,5 +1,5 @@
 // The screens. A list screen is one component, configured per entity set.
-import type { TAtscriptAnnotatedType, TAtscriptDataType } from "@atscript/typescript/utils";
+import type { TAtscriptAnnotatedType } from "@atscript/typescript/utils";
 import type { LocalRowAction, RowActionsConfig } from "@atscript/vue-table";
 import type { RouteRecordRaw } from "vue-router";
 
@@ -12,22 +12,20 @@ import ListScreen from "./screens/ListScreen.vue";
 import OrderScreen from "./screens/OrderScreen.vue";
 import OverviewScreen from "./screens/OverviewScreen.vue";
 
-/** A field of the records of type T. */
-type Field<T extends TAtscriptAnnotatedType> = keyof TAtscriptDataType<T> & string;
-
-export interface ListConfig<T extends TAtscriptAnnotatedType = TAtscriptAnnotatedType> {
+/** A list screen. Its field names are checked against R, the type of its rows. */
+export interface ListConfig<R = Record<string, unknown>> {
   path: string;
-  /** The entity set's type: its URL, and the fields below are its own. */
-  type: T;
+  /** The entity set's type, which gives its URL. */
+  type: TAtscriptAnnotatedType;
   title: string;
   lead: string;
   /** One record, in a sentence: "coffee". */
   item: string;
   /** The field that names a record in the side sheet. */
-  name: Field<T>;
+  name: keyof R;
   /** Columns shown at first (the rest are in Columns), and the filters shown at first. */
-  columns: Field<T>[];
-  filters: Field<T>[];
+  columns: (keyof R)[];
+  filters: (keyof R)[];
   /** A record opens on its own page (`<path>/:id`) instead of the side sheet. */
   page?: boolean;
   /** The rows' menu: the service's actions, and our own after them (`extra`). */
@@ -35,9 +33,6 @@ export interface ListConfig<T extends TAtscriptAnnotatedType = TAtscriptAnnotate
   /** The coffee bag's art beside the sheet's title (components/LabelArt.vue). */
   art?: boolean;
 }
-
-/** A list screen, its field names checked against its type. */
-const list = <T extends TAtscriptAnnotatedType>(config: ListConfig<T>) => config;
 
 /** "Receive beans…" on a coffee: an `extra` row action over the service's unbound action receiveBeans, its
  *  parameters in a dialog (a message the service puts on a parameter lands on its field).
@@ -57,7 +52,7 @@ const receiveBeans: LocalRowAction = {
     }),
 };
 
-const coffees = list({
+const coffees: ListConfig<roastery.Coffee> = {
   path: "/coffees",
   type: roastery.Coffee,
   title: "Coffees",
@@ -68,9 +63,9 @@ const coffees = list({
   filters: ["origin_code", "process_code", "active"],
   art: true,
   rowActions: { extra: [receiveBeans] },
-});
+};
 
-const orders = list({
+const orders: ListConfig<roastery.Order> = {
   path: "/orders",
   type: roastery.Order,
   title: "Orders",
@@ -80,9 +75,9 @@ const orders = list({
   columns: ["ID", "status_code", "cafe_ID", "country_code", "orderDate", "deliveryDate", "total"],
   filters: ["status_code", "country_code", "cafe_ID", "orderDate"],
   page: true,
-});
+};
 
-const cafes = list({
+const cafes: ListConfig<roastery.Cafe> = {
   path: "/cafes",
   type: roastery.Cafe,
   title: "Cafés",
@@ -91,7 +86,7 @@ const cafes = list({
   name: "name",
   columns: ["ID", "country_code", "city", "email"],
   filters: ["country_code", "city"],
-});
+};
 
 export const nav = [{ path: "/", title: "Overview" }, coffees, orders, cafes];
 

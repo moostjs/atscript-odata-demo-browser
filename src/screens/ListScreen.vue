@@ -1,8 +1,7 @@
-<script setup lang="ts" generic="T extends TAtscriptAnnotatedType">
+<script setup lang="ts">
 // An entity set's table and toolbar, a record in a side sheet or on its own page (routes.ts configures each set).
 // The browser client reads the set's /meta from the live $metadata, so its columns, filters, value helps and the
 // service's bound actions need no code here. https://odata.atscript.dev/guide/operations#actions-in-atscript-ui
-import type { TAtscriptAnnotatedType } from "@atscript/typescript/utils";
 import { AsTableRoot, AsWindowTable, createDefaultCellTypes, useTableUrlQuery, type ActionResult, type TVueTableActionInfo } from "@atscript/vue-table";
 import { ref } from "vue";
 import { useRoute, useRouter } from "vue-router";
@@ -17,13 +16,13 @@ import { actionToast } from "../lib/toasts";
 import { urlOf } from "../odata";
 import type { ListConfig } from "../routes";
 
-const props = defineProps<{ screen: ListConfig<T> }>();
+const props = defineProps<{ screen: ListConfig }>();
 const route = useRoute();
 const router = useRouter();
 const url = urlOf(props.screen.type);
 const urlQuery = useTableUrlQuery(route, router); // filters, sorters and search live in the URL
-const columnNames = ref<string[]>([...props.screen.columns]);
-const filterFields = ref<string[]>([...props.screen.filters]);
+const columnNames = ref([...props.screen.columns]);
+const filterFields = ref([...props.screen.filters]);
 const types = createDefaultCellTypes();
 const components = { coffee: CoffeeCell, roast: RoastCell, status: StatusCell }; // @ui.table.component in roastery.ui.as
 const root = ref<InstanceType<typeof AsTableRoot>>();
