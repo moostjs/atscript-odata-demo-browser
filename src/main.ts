@@ -1,5 +1,4 @@
-// The OData client factory first (it imports the annotate blocks before any screen uses a type), then styles,
-// the router and the app.
+// The OData client factory first: it imports the annotate blocks before any screen uses a type.
 import { odata } from "./odata";
 import "@unocss/reset/tailwind.css";
 import "@fontsource-variable/inter";

@@ -13,7 +13,11 @@ import { odata, setUrl } from "../odata";
 type Row = Record<string, any>;
 const table = (set: string) => getDefaultClientFactory()(setUrl(set));
 /** The last six months as the service dates its orders ("2026-11", in UTC), this one last. */
-const sixMonths = [-5, -4, -3, -2, -1, 0].map((offset) => { const d = new Date(); d.setUTCMonth(d.getUTCMonth() + offset, 1); return d.toISOString().slice(0, 7); });
+const sixMonths = [-5, -4, -3, -2, -1, 0].map((offset) => {
+  const d = new Date();
+  d.setUTCMonth(d.getUTCMonth() + offset, 1);
+  return d.toISOString().slice(0, 7);
+});
 const thisMonth = sixMonths[5];
 const ORDER = ["N", "C", "S", "D", "X"]; // the pipeline's stages; Cancelled stands apart
 

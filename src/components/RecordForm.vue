@@ -68,9 +68,9 @@ async function save(data: unknown) {
     const patch = asForm.value!.getPatch();
     if (Object.keys(patch).length === 0) return;
     await client.update({ ...patch, ...key }); // If-Match: the token the row was read with
+    emit("saved"); // the list reads again while the form does
     asForm.value!.rebaseOnto({ value: await read() }); // the new token, for the next save
     toast("good", `Saved ${title.value}`);
-    emit("saved");
   } catch (error) {
     await refused(error);
   }
