@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
     plugins: [atscript(), uno(), vue()],
     server: {
       proxy: {
-        [SERVICE_PATH]: { target: service.origin, changeOrigin: true, rewrite: (path) => service.pathname + path.slice(SERVICE_PATH.length) },
+        [SERVICE_PATH]: { target: service.origin, changeOrigin: true, rewrite: (path) => service.pathname.replace(/\/$/, "") + path.slice(SERVICE_PATH.length) },
       },
     },
   };

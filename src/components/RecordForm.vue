@@ -6,6 +6,7 @@
 import { ClientError, VersionMismatchError } from "@atscript/db-client";
 import { FORM_ERROR_KEY, getMetaEntry, validatorErrorsToMap, type FormDef, type MetaResponse } from "@atscript/ui";
 import { AsForm, createAsFormDef, createDefaultTypes, type AsFormExposed } from "@atscript/vue-form";
+import { useTableContextOptional } from "@atscript/vue-table";
 import { onKeyStroke } from "@vueuse/core";
 import { computed, ref, shallowRef } from "vue";
 
@@ -16,7 +17,8 @@ const props = defineProps<{ url: string; id: string; item: string; name: string;
 const emit = defineEmits<{ close: []; saved: [id?: unknown]; loaded: [row: Row] }>();
 defineExpose({ reread });
 
-const entry = getMetaEntry(props.url); // the set's client, /meta and type, as the table already loaded them
+const entry = getMetaEntry(props.url); // the set's client, /meta and type, loaded once per set and shared with its table
+const table = useTableContextOptional(); // the table the form sits in: its confirm dialog asks before a delete
 const client = entry.client;
 const types = createDefaultTypes();
 const creating = props.id === "new";
@@ -27,7 +29,7 @@ const asForm = ref<AsFormExposed<{ value: Row }> | null>(null);
 const errors = ref<Record<string, string>>({});
 const notice = ref("");
 const title = computed(() => (creating ? `New ${props.item}` : String(form.value?.formData.value[props.name] ?? "")));
-// When the row last changed: the service stamps every row it writes, and that stamp is its version token.
+// When the row last changed
 const stamp = computed(() => {
   const row = form.value?.formData.value;
   if (creating || !row?.modifiedAt) return "";
@@ -35,7 +37,7 @@ const stamp = computed(() => {
 });
 
 onKeyStroke("Escape", (event) => {
-  if (props.sheet && !event.defaultPrevented && !document.querySelector("[role=listbox], [role=menu], [role=dialog]")) emit("close"); // a picker closes first
+  if (props.sheet && !event.defaultPrevented && !document.querySelector("[role=listbox], [role=menu], [role=dialog], [role=alertdialog]")) emit("close"); // a picker or dialog closes first
 });
 
 async function read(): Promise<Row> {
@@ -77,6 +79,7 @@ async function save(data: unknown) {
 }
 
 async function remove() {
+  if (!(await table?.state.prompt(`Delete this ${props.item}?`, { confirmButton: "Delete", scope: "error" }))) return;
   try {
     await client.remove(key);
     toast("good", `Deleted ${title.value}`);
