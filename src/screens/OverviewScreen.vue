@@ -3,8 +3,9 @@
 // $apply, and the service's bestsellers function. Made together, the four calls go out as one $batch. The rows are
 // typed by what each call selects. https://odata.atscript.dev/guide/aggregation,
 // https://odata.atscript.dev/guide/browser-client#batching
-import { computed, shallowRef } from "vue";
+import { shallowRef } from "vue";
 
+import HeroBanner from "../components/HeroBanner.vue";
 import LabelArt from "../components/LabelArt.vue";
 import * as roastery from "../generated/roastery.as";
 import { ops } from "../generated/roastery.model.gen";
@@ -47,15 +48,6 @@ const data = shallowRef<Awaited<typeof overview>>();
 const failed = shallowRef("");
 overview.then((value) => (data.value = value), (error) => (failed.value = errorText(error)));
 
-// The banner: a greeting by the local hour, and the pipeline's next steps, new orders to confirm and confirmed ones to ship
-const hour = new Date().getHours();
-const greeting = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
-const todo = computed(() => {
-  if (!data.value) return "";
-  const [toConfirm, toShip] = ["N", "C"].map((code) => data.value!.stages.find((s) => s.status_code === code)?.orders ?? 0);
-  return `${toConfirm} new order${toConfirm === 1 ? "" : "s"} to confirm · ${toShip} to ship`;
-});
-
 /** The largest value of a column, at least 1: the full length of its bars. */
 const max = <R>(rows: R[] = [], key: keyof R) => Math.max(1, ...rows.map((r) => Number(r[key])));
 const compact = new Intl.NumberFormat(undefined, { notation: "compact", maximumFractionDigits: 1 });
@@ -64,10 +56,8 @@ const monthName = (m: string) => new Date(`${m}-01T12:00`).toLocaleDateString(un
 
 <template>
   <div class="page overview">
-    <header class="card banner dark">
-      <h1>{{ greeting }}</h1>
-      <p>{{ todo }}</p>
-    </header>
+    <h1 class="sr-only">Overview</h1>
+    <HeroBanner />
     <p v-if="failed" class="notice">{{ failed }}</p>
     <div class="ov">
       <section class="card layer-0 ov-card wide">
