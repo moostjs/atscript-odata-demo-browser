@@ -39,7 +39,8 @@ regenerated.
 | `atscript.config.ts` | you | Atscript's plugins; the OData plugin turns `src/generated/roastery.xml` into types on every build |
 | `src/generated/` | the tools | `roastery.xml` (the service's `$metadata`), `roastery.value-helps.json` (the language it was read in), `roastery.as` (the types), `roastery.model.gen.ts` (the service model and the operation handles). Never edit these files: `pnpm generate` and the build write them |
 | `src/model/roastery.ui.as` | you | `annotate` blocks over the generated types: column widths, the form grid, hidden fields, custom cells |
-| `src/odata.ts` | you | the OData client factory, Atscript UI's source of data |
+| `src/model/coffee-row.as` | you | the Sold column the page adds to Coffees, on a view of Coffees |
+| `src/odata.ts` | you | the OData client factory, Atscript UI's source of data, and how Sold is computed |
 | `src/main.ts` | you | reads the live `$metadata`, then mounts the app |
 | `src/routes.ts`, `src/screens/` | you | the screens: one list screen for every entity set, the order page, the overview |
 | `src/components/`, `src/lib/` | you | the toolbar, the record form, the action bar, custom cells, toasts, the form dialog |
@@ -50,7 +51,7 @@ Read the code in this order:
 
 1. `atscript.config.ts`
 2. `src/generated/`
-3. `src/model/roastery.ui.as`
+3. `src/model/`
 4. `src/odata.ts`
 5. `src/main.ts`
 6. `src/screens/ListScreen.vue`

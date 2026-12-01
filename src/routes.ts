@@ -7,6 +7,7 @@ import * as roastery from "./generated/roastery.as";
 import { ops } from "./generated/roastery.model.gen";
 import { openDialog } from "./lib/dialog";
 import { toast } from "./lib/toasts";
+import { CoffeeRow } from "./model/coffee-row.as";
 import { odata } from "./odata";
 import ListScreen from "./screens/ListScreen.vue";
 import OrderScreen from "./screens/OrderScreen.vue";
@@ -15,7 +16,7 @@ import OverviewScreen from "./screens/OverviewScreen.vue";
 /** A list screen. Its field names are checked against R, the type of its rows. */
 export interface ListConfig<R = Record<string, unknown>> {
   path: string;
-  /** The entity set's type (a type whose rows are R), which gives its URL. */
+  /** The entity set's type, or a view's (a type whose rows are R), which gives its URL. */
   type: TAtscriptAnnotatedType & (new () => R);
   title: string;
   lead: string;
@@ -52,14 +53,15 @@ const receiveBeans: LocalRowAction = {
     }),
 };
 
-const coffees: ListConfig<roastery.Coffee> = {
+// Coffees with Sold, the column the page adds (src/model/coffee-row.as)
+const coffees: ListConfig<CoffeeRow> = {
   path: "/coffees",
-  type: roastery.Coffee,
+  type: CoffeeRow,
   title: "Coffees",
   lead: "Green-coffee lots on sale to cafés, by the kilo.",
   item: "coffee",
   name: "name",
-  columns: ["ID", "origin_code", "process_code", "roastLevel", "score", "price", "stockKg"],
+  columns: ["ID", "origin_code", "process_code", "roastLevel", "score", "price", "stockKg", "soldKg"],
   filters: ["origin_code", "process_code", "active"],
   art: true,
   rowActions: { extra: [receiveBeans] },
