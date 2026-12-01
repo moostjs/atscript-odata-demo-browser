@@ -4,7 +4,7 @@ Roastery is a coffee roaster's wholesale desk: an overview, coffees, orders with
 are [Atscript UI](https://ui.atscript.dev) tables and forms, and the page talks to an OData v4 service with the
 browser client of [Atscript OData](https://odata.atscript.dev), with no server of your own in between.
 
-![The Coffees list with a coffee open in the side sheet](.github/screenshot.png)
+![The Coffees list, with the Sold column the page adds](.github/screenshot.png)
 
 [Open the live app](https://browser.demo.odata.atscript.dev) · [Read the walkthrough](https://odata.atscript.dev/demo/browser)
 
