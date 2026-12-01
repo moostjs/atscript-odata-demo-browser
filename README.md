@@ -20,18 +20,6 @@ pnpm dev
 Open the URL Vite prints. The app uses the public service at `https://demo.odata.atscript.dev/odata/v4/roastery`
 through Vite's proxy. Everyone shares its data, and it resets every 30 minutes.
 
-## Use a local service
-
-Run [the Roastery service](https://github.com/moostjs/atscript-odata-demo-service) on your machine, then point the
-proxy at it:
-
-```sh
-ODATA_URL=http://localhost:4010/odata/v4/roastery pnpm dev
-```
-
-Or put `ODATA_URL=http://localhost:4010/odata/v4/roastery` in `.env.local`. It is the same service, so nothing is
-regenerated.
-
 ## What's where
 
 | Path | Written by | What |
