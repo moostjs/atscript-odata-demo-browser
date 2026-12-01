@@ -1,7 +1,6 @@
 // The OData client factory first: it imports the annotate blocks before any screen uses a type.
 import { odata } from "./odata";
 import "@unocss/reset/tailwind.css";
-import "@fontsource-variable/inter";
 import "virtual:uno.css";
 import "./styles/app.css";
 import { createApp } from "vue";

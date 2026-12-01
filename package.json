@@ -28,7 +28,6 @@
     "@atscript/ui-styles": "0.1.204",
     "@atscript/vue-form": "0.1.204",
     "@atscript/vue-table": "0.1.204",
-    "@fontsource-variable/inter": "^5.2.0",
     "@tanstack/vue-virtual": "^3.13.26",
     "@uniqu/core": "0.2.3",
     "@vueuse/core": "^14.3.0",

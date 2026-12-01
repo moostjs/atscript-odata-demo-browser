@@ -43,9 +43,9 @@ regenerated.
 | `src/odata.ts` | you | the OData client factory, Atscript UI's source of data, and how Sold is computed |
 | `src/main.ts` | you | reads the live `$metadata`, then mounts the app |
 | `src/routes.ts`, `src/screens/` | you | the screens: one list screen for every entity set, the order page, the overview |
-| `src/components/`, `src/lib/` | you | the toolbar, the record form, the action bar, custom cells, toasts, the form dialog |
+| `src/components/`, `src/lib/` | you | the toolbar, the record form, the action bar, custom cells, toasts, the form dialog, About |
 | `vite.config.ts` | you | the Vite plugins and the proxy to `ODATA_URL` |
-| `uno.config.ts`, `src/styles/app.css` | you | the theme (one palette, on vunor) and the layout |
+| `uno.config.ts`, `src/styles/app.css`, `public/` | you | the look: one palette on vunor, the fonts and the brand's images, and the layout |
 
 Read the code in this order:
 
