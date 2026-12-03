@@ -72,9 +72,9 @@ changes.
 | `pnpm check` | type-checks the app |
 | `pnpm build` | builds the app into `dist/` |
 
-`pnpm check` prints four warnings that an `annotate` block "applies only in builds including this file". They are
-expected: the generated `roastery.as` cannot import your blocks, so `src/odata.ts` imports them before the types are
-used.
+`pnpm check` prints one warning, that the `annotate` block on `Coffee` "applies only in builds including this
+file": `src/model/coffee-row.as` uses `Coffee` and cannot import `src/model/roastery.ui.as`, which has no type to import.
+It is expected: `src/odata.ts` imports the blocks before the types are used.
 
 ## License
 
