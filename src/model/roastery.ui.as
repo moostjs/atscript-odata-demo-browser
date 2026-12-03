@@ -5,7 +5,9 @@
 // https://odata.atscript.dev/guide/generating-models#enrich-the-generated-types
 import { Cafe, Coffee, CoffeeRepriceParams, Order, OrderItem } from '../generated/roastery'
 
-annotate Coffee {
+// `export annotate` also exports Coffee from this file: coffee-row.as imports it from here, so CoffeeRow gets these
+// hints in every build that includes it. https://atscript.dev/packages/typescript/ad-hoc-annotations#export-rules
+export annotate Coffee {
     @ui.form.hidden
     @ui.table.type 'text'
     @ui.table.component 'coffee'
