@@ -29,7 +29,7 @@
     "@atscript/vue-form": "0.1.211",
     "@atscript/vue-table": "0.1.211",
     "@tanstack/vue-virtual": "^3.13.26",
-    "@uniqu/core": "0.4.1",
+    "@uniqu/core": "0.4.2",
     "@vueuse/core": "^14.3.0",
     "reka-ui": "^2.9.8",
     "vue": "^3.5.0",
