@@ -19,6 +19,7 @@ pnpm dev
 
 Open the URL Vite prints. The app uses the public service at `https://demo.odata.atscript.dev/odata/v4/roastery`
 through Vite's proxy. Everyone shares its data, and it resets every 30 minutes.
+Its orders are draft-enabled, as in SAP CAP, and the app saves them like any other record.
 
 ## What's where
 

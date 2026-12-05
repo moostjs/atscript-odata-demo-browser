@@ -69,6 +69,8 @@ load().catch((error) => toast("bad", `Could not open the ${props.item}`, errorTe
 async function save(data: unknown) {
   errors.value = {};
   notice.value = "";
+  // Orders and their items are draft-enabled on the service: for them this one save goes out as the draft steps
+  // (Edit, change, Prepare, Activate) inside Atscript OData. No draft code here: https://odata.atscript.dev/guide/drafts
   try {
     if (creating) {
       const { insertedId } = await client.insert(data as Row);
