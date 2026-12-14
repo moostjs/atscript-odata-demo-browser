@@ -35,6 +35,7 @@ const meta = shallowRef<MetaResponse>();
 const form = shallowRef<{ def: FormDef; formData: { value: Row } }>();
 const asForm = ref<AsFormExposed<{ value: Row }> | null>(null);
 const errors = ref<Record<string, string>>({});
+const saving = ref(false);
 const notice = ref("");
 const title = computed(() => (creating ? `New ${props.item}` : String(form.value?.formData.value[props.name] ?? "")));
 // When the row last changed
@@ -71,6 +72,7 @@ async function save(data: unknown) {
   notice.value = "";
   // Orders and their items are draft-enabled on the service: for them this one save goes out as the draft steps
   // (Edit, change, Prepare, Activate) inside Atscript OData. No draft code here: https://odata.atscript.dev/guide/drafts
+  saving.value = true;
   try {
     if (creating) {
       const { insertedId } = await client.insert(data as Row);
@@ -85,6 +87,8 @@ async function save(data: unknown) {
     toast("good", `Saved ${title.value}`);
   } catch (error) {
     await refused(error);
+  } finally {
+    saving.value = false;
   }
 }
 
@@ -139,7 +143,8 @@ async function refused(error: unknown) {
     </header>
     <h2 class="sheet-title"><slot v-if="form" name="art" :row="form.formData.value" />{{ sheet ? title : "Details" }}</h2>
     <p v-if="notice" class="notice" role="status">{{ notice }}</p>
-    <AsForm v-if="form" ref="asForm" class="sheet-form" :def="form.def" :form-data="form.formData" :types :components :errors track-changes hide-root-title @submit="save">
+    <!-- loading: the form is busy while the save runs, so it can't be sent twice, and keyboard focus returns where it was -->
+    <AsForm v-if="form" ref="asForm" class="sheet-form" :def="form.def" :form-data="form.formData" :types :components :errors :loading="saving" track-changes hide-root-title @submit="save">
       <template #form.submit="{ isDirty }">
         <footer class="sheet-ft">
           <p v-if="stamp" class="stamp">{{ stamp }}</p>
