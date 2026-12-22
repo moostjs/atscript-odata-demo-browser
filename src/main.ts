@@ -10,7 +10,9 @@ import App from "./App.vue";
 import { service } from "./lib/service";
 import { routes } from "./routes";
 
-// Read the live $metadata before the first screen renders: the generated types follow the running service.
-// If it cannot be read, App.vue says the service is not answering. https://odata.atscript.dev/guide/live-metadata
-await odata.connect().catch(() => (service.down = true));
-createApp(App).use(createRouter({ history: createWebHistory(), routes })).mount("#app");
+// The shell shows at once; the first screen waits for the live $metadata, so the generated types follow the running
+// service. If it cannot be read, App.vue says the service is not answering. https://odata.atscript.dev/guide/live-metadata
+const connected = odata.connect().catch(() => (service.down = true));
+const router = createRouter({ history: createWebHistory(), routes });
+router.beforeEach(async () => void (await connected));
+createApp(App).use(router).mount("#app");

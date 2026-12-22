@@ -10,6 +10,7 @@ import { toast } from "./lib/toasts";
 import { CoffeeRow } from "./model/coffee-row.as";
 import { odata } from "./odata";
 import ListScreen from "./screens/ListScreen.vue";
+import NotFoundScreen from "./screens/NotFoundScreen.vue";
 import OrderScreen from "./screens/OrderScreen.vue";
 import OverviewScreen from "./screens/OverviewScreen.vue";
 
@@ -92,8 +93,15 @@ const cafes: ListConfig<roastery.Cafe> = {
 
 export const nav = [{ path: "/", title: "Overview" }, coffees, orders, cafes];
 
+const ID = ":id(\\d+|new)"; // a record's number, or a new one
 export const routes: RouteRecordRaw[] = [
   { path: "/", name: "overview", component: OverviewScreen },
-  { path: "/orders/:id", name: "order", component: OrderScreen, props: true },
-  ...[coffees, orders, cafes].map((screen) => ({ path: `${screen.path}${screen.page ? "" : "/:id?"}`, name: screen.path.slice(1), component: ListScreen, props: { screen } })),
+  { path: `/orders/${ID}`, name: "order", component: OrderScreen, props: true },
+  ...[coffees, orders, cafes].map((screen) => ({
+    path: `${screen.path}${screen.page ? "" : `/${ID}?`}`,
+    name: screen.path.slice(1),
+    component: ListScreen,
+    props: { screen },
+  })),
+  { path: "/:path(.*)*", name: "not-found", component: NotFoundScreen },
 ];
