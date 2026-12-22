@@ -30,9 +30,9 @@ Its orders are draft-enabled, as in SAP CAP, and the app saves them like any oth
 | `src/model/roastery.ui.as` | you | `annotate` blocks over the generated types: column widths, the form grid, hidden fields, custom cells. `Coffee`'s block is exported (`export annotate`), so `coffee-row.as` imports `Coffee` from here |
 | `src/model/coffee-row.as` | you | the Sold column the page adds to Coffees, on a view of Coffees |
 | `src/odata.ts` | you | the OData client factory, Atscript UI's source of data, and how Sold is computed |
-| `src/main.ts` | you | reads the live `$metadata`, then mounts the app |
+| `src/main.ts` | you | mounts the app; its first screen waits for the live `$metadata` |
 | `src/routes.ts`, `src/screens/` | you | the screens: one list screen for every entity set, the order page, the overview |
-| `src/components/`, `src/lib/` | you | the toolbar, the record form, the action bar, custom cells, toasts, the form dialog, About |
+| `src/components/`, `src/lib/` | you | the toolbar, the record form, the action bar, custom cells, toasts, the form dialog, About; the guard of unsaved edits (`leave-guard.ts`) and the keyboard focus (`focus.ts`) |
 | `vite.config.ts` | you | the Vite plugins and the proxy to `ODATA_URL` |
 | `uno.config.ts`, `src/styles/app.css`, `public/` | you | the look: one palette on vunor, the fonts and the brand's images, and the layout |
 
@@ -60,8 +60,8 @@ changes.
 
 1. Put its URL in the `generate` script of `package.json` and run `pnpm generate`.
 2. Set `ODATA_URL` to it.
-3. If its path differs from `/odata/v4/roastery` (for example `/sap/opu/odata/sap/…`), change `baseUrl` in
-   `src/odata.ts` and the proxied path in `vite.config.ts`.
+3. In development that is all: Vite's proxy sends the page's `/odata/v4/roastery` to `ODATA_URL`, whatever its path. In
+   production, have your web server do the same, or set `baseUrl` in `src/odata.ts` to the service's own path.
 4. Write your own `annotate` blocks and screens for its types: these screens are for the Roastery's.
 
 ## Scripts
