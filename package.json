@@ -18,16 +18,16 @@
     "check": "asc -f dts && vue-tsc --noEmit"
   },
   "dependencies": {
-    "@atscript/core": "0.2.54",
-    "@atscript/db": "0.1.245",
-    "@atscript/db-client": "0.1.245",
+    "@atscript/core": "0.2.56",
+    "@atscript/db": "0.1.247",
+    "@atscript/db-client": "0.1.247",
     "@atscript/odata": "0.0.27",
     "@atscript/odata-client": "0.0.27",
-    "@atscript/typescript": "0.2.54",
-    "@atscript/ui": "0.1.243",
-    "@atscript/ui-styles": "0.1.243",
-    "@atscript/vue-form": "0.1.243",
-    "@atscript/vue-table": "0.1.243",
+    "@atscript/typescript": "0.2.56",
+    "@atscript/ui": "0.1.244",
+    "@atscript/ui-styles": "0.1.244",
+    "@atscript/vue-form": "0.1.244",
+    "@atscript/vue-table": "0.1.244",
     "@tanstack/vue-virtual": "^3.13.26",
     "@uniqu/core": "0.6.1",
     "@vueuse/core": "^14.3.0",
@@ -44,7 +44,7 @@
     "@vitejs/plugin-vue": "^6.0.0",
     "typescript": "~5.9.0",
     "unocss": "^66.7.0",
-    "unplugin-atscript": "0.2.54",
+    "unplugin-atscript": "0.2.56",
     "vite": "^8.0.0",
     "vue-tsc": "^3.2.0"
   }
