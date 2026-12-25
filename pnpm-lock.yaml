@@ -18,11 +18,11 @@ importers:
         specifier: 0.1.249
         version: 0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)
       '@atscript/odata':
-        specifier: 0.0.27
-        version: 0.0.27(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)
+        specifier: 0.0.28
+        version: 0.0.28(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)
       '@atscript/odata-client':
-        specifier: 0.0.27
-        version: 0.0.27(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))
+        specifier: 0.0.28
+        version: 0.0.28(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))
       '@atscript/typescript':
         specifier: 0.2.58
         version: 0.2.58(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@prostojs/logger@0.4.4)(@prostojs/router@0.3.9)(@wooksjs/event-core@0.8.27)(wooks@0.8.27)
@@ -112,8 +112,8 @@ packages:
       '@atscript/typescript': ^0.2.58
       '@uniqu/core': ^0.6.1
 
-  '@atscript/odata-client@0.0.27':
-    resolution: {integrity: sha512-TUhZbrtrvZ0VMCa24GbTb8SoxFYNqay8lFPT27JPnt6APoTWs3CP4drMxVj4FIbfmPII0hv+rYzC4zo53XvVbA==}
+  '@atscript/odata-client@0.0.28':
+    resolution: {integrity: sha512-BKA0s9sm6ek2Ui8c8eONikWJVUTEjMz9k8lrKWhMh5JAw2unXxGGuOByTAduhzCY2LqfZwhdoFqCMv3yeM6Mtw==}
     peerDependencies:
       '@atscript/db': ^0.1.244
       '@atscript/db-client': ^0.1.244
@@ -124,8 +124,8 @@ packages:
       vite:
         optional: true
 
-  '@atscript/odata@0.0.27':
-    resolution: {integrity: sha512-bqTYrsfthI8gCM+D/I6eSDrVkGlKUX5scbKp7aYqOK5JQXyNWTpCed8T9r97waY8OuCgW7ibWE0Ti3IYHOg2yA==}
+  '@atscript/odata@0.0.28':
+    resolution: {integrity: sha512-aU+kK9wPfKf7zvjqya4/UVLbrSSAXFW1AgZrS+yT7e77cY6/H7mskd8H7lEGF/lQLU4524GnXwQ8cvbIEJl04A==}
     hasBin: true
     peerDependencies:
       '@atscript/core': ^0.2.53
@@ -1390,11 +1390,11 @@ snapshots:
       '@atscript/typescript': 0.2.58(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@prostojs/logger@0.4.4)(@prostojs/router@0.3.9)(@wooksjs/event-core@0.8.27)(wooks@0.8.27)
       '@uniqu/core': 0.6.1
 
-  '@atscript/odata-client@0.0.27(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))':
+  '@atscript/odata-client@0.0.28(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)(vite@8.4.0(@types/node@24.19.4)(jiti@2.7.0))':
     dependencies:
       '@atscript/db': 0.1.249(@atscript/core@0.2.58)(@atscript/typescript@0.2.58)(@uniqu/core@0.6.1)
       '@atscript/db-client': 0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)
-      '@atscript/odata': 0.0.27(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)
+      '@atscript/odata': 0.0.28(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)
       '@atscript/typescript': 0.2.58(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@prostojs/logger@0.4.4)(@prostojs/router@0.3.9)(@wooksjs/event-core@0.8.27)(wooks@0.8.27)
       '@uniqu/core': 0.6.1
     optionalDependencies:
@@ -1403,7 +1403,7 @@ snapshots:
       - '@atscript/core'
       - '@atscript/ui'
 
-  '@atscript/odata@0.0.27(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)':
+  '@atscript/odata@0.0.28(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@atscript/typescript@0.2.58)(@atscript/ui@0.1.245(@atscript/core@0.2.58)(@atscript/db-client@0.1.249(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@atscript/db@0.1.249)(@atscript/typescript@0.2.58))(@uniqu/core@0.6.1)':
     dependencies:
       '@atscript/typescript': 0.2.58(@atscript/core@0.2.58)(@atscript/db@0.1.249)(@prostojs/logger@0.4.4)(@prostojs/router@0.3.9)(@wooksjs/event-core@0.8.27)(wooks@0.8.27)
       '@uniqu/core': 0.6.1
