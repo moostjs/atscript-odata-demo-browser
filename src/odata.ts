@@ -18,7 +18,7 @@ setDefaultClientFactory(odata);
 
 // Sold on Coffees (src/model/coffee-row.as), which the service doesn't have: the kg of the coffee in the orders that
 // weren't cancelled, one aggregate() on OrderItems per page of rows. The Moost app fills it in its controller.
-// https://odata.atscript.dev/guide/browser-client#computed-columns
+// https://odata.atscript.dev/guide/computed-columns
 odata.computeHost(CoffeeRow, async (rows, ctx) => {
   if (!ctx.fields.has("soldKg") || rows.length === 0) return;
   const sold = await odata.client(roastery.OrderItem).aggregate({

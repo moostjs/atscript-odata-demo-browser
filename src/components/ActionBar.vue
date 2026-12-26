@@ -2,7 +2,7 @@
 // The actions on one record, as buttons: those the service offers on it now (availableActions(), from the
 // action-availability the $metadata declares), an input form where the action has one. Once one has run, or was
 // refused, the page reads the record again, and the new row its actions.
-// https://odata.atscript.dev/guide/operations#availability
+// https://odata.atscript.dev/guide/operations-browser#availability
 import { getMetaEntry, type TDbActionInfo } from "@atscript/ui";
 import { ref, shallowRef, watch } from "vue";
 

@@ -2,7 +2,7 @@
 // The roastery at a glance. Three grouped reads with the clients' aggregate(), which the service answers with
 // $apply, and the service's bestsellers function. Made together, the four calls go out as one $batch. The rows are
 // typed by what each call selects. https://odata.atscript.dev/guide/aggregation,
-// https://odata.atscript.dev/guide/browser-client#batching
+// https://odata.atscript.dev/guide/batching
 import { shallowRef } from "vue";
 
 import HeroBanner from "../components/HeroBanner.vue";

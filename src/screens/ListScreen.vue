@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // An entity set's table and toolbar, a record in a side sheet or on its own page (routes.ts configures each set).
 // The browser client reads the set's /meta from the live $metadata, so its columns, filters, value helps and the
-// service's bound actions need no code here. https://odata.atscript.dev/guide/operations#actions-in-atscript-ui
+// service's bound actions need no code here. https://odata.atscript.dev/guide/operations-browser#actions-in-atscript-ui
 import { AsTableRoot, AsWindowTable, createDefaultCellTypes, useTableUrlQuery, type ActionResult, type TVueTableActionInfo } from "@atscript/vue-table";
 import { ref } from "vue";
 import { useRoute, useRouter } from "vue-router";
